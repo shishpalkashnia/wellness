@@ -1,0 +1,14 @@
+{
+  "name": "dermacare-clinic",
+  "version": "1.0.0",
+  "description": "Premium Dermatology Clinic Website",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.2"
+  }
+}
