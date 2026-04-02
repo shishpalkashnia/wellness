@@ -318,9 +318,9 @@ function injectRemainingHTML() {
         </div>
         <div class="team__grid">
           ${[
-            { name: 'Dr. Sarah Mitchell', role: 'MD, FAAD — Lead Dermatologist', bio: '15+ years in clinical and cosmetic dermatology. Harvard Medical School.', badge: 'Medical Director', img: '/assets/images/hero-doctor.png' },
-            { name: 'Dr. James Rivera', role: 'MD — Cosmetic Dermatology', bio: 'Expert in laser therapy, injectables, and regenerative treatments. Published researcher.', badge: 'Senior Physician', img: '/assets/images/team-doctor.png' },
-            { name: 'Dr. Amara Obi', role: 'MD, PhD — Diagnostic Dermatology', bio: 'Specialist in dermoscopy and early skin cancer detection. Johns Hopkins trained.', badge: 'Head of Diagnostics', img: '/assets/images/hero-doctor.png' },
+            { name: 'Dr. Sarah Mitchell', role: 'MD, FAAD — Lead Dermatologist', bio: '15+ years in clinical and cosmetic dermatology. Harvard Medical School.', badge: 'Medical Director', img: new URL('./assets/images/hero-doctor.png', import.meta.url).href },
+            { name: 'Dr. James Rivera', role: 'MD — Cosmetic Dermatology', bio: 'Expert in laser therapy, injectables, and regenerative treatments. Published researcher.', badge: 'Senior Physician', img: new URL('./assets/images/team-doctor.png', import.meta.url).href },
+            { name: 'Dr. Amara Obi', role: 'MD, PhD — Diagnostic Dermatology', bio: 'Specialist in dermoscopy and early skin cancer detection. Johns Hopkins trained.', badge: 'Head of Diagnostics', img: new URL('./assets/images/hero-doctor.png', import.meta.url).href },
           ].map((doc, i) => `
             <article class="team-card" data-animate="fade-up" data-delay="${i * 150}">
               <div class="team-card__image-wrap">
@@ -394,9 +394,9 @@ function injectRemainingHTML() {
         </div>
         <div class="blog__grid">
           ${[
-            { title: 'The Ultimate Guide to SPF: Why Sunscreen Is Your Skin\'s Best Friend', cat: 'Skincare Tips', date: 'March 25, 2026', excerpt: 'Why dermatologists insist on daily SPF — even on cloudy days.', img: '/assets/images/hero-collage.png' },
-            { title: 'AI in Dermatology: How ML Is Revolutionizing Skin Cancer Detection', cat: 'Innovation', date: 'March 18, 2026', excerpt: 'How AI tools help dermatologists catch melanoma earlier than ever.', img: '/assets/images/about-clinic.png' },
-            { title: 'Microneedling vs Chemical Peels: Which Is Right for You?', cat: 'Cosmetic', date: 'March 10, 2026', excerpt: 'A side-by-side comparison of two popular skin rejuvenation treatments.', img: '/assets/images/services-grid.png' },
+            { title: 'The Ultimate Guide to SPF: Why Sunscreen Is Your Skin\'s Best Friend', cat: 'Skincare Tips', date: 'March 25, 2026', excerpt: 'Why dermatologists insist on daily SPF — even on cloudy days.', img: new URL('./assets/images/hero-collage.png', import.meta.url).href },
+            { title: 'AI in Dermatology: How ML Is Revolutionizing Skin Cancer Detection', cat: 'Innovation', date: 'March 18, 2026', excerpt: 'How AI tools help dermatologists catch melanoma earlier than ever.', img: new URL('./assets/images/about-clinic.png', import.meta.url).href },
+            { title: 'Microneedling vs Chemical Peels: Which Is Right for You?', cat: 'Cosmetic', date: 'March 10, 2026', excerpt: 'A side-by-side comparison of two popular skin rejuvenation treatments.', img: new URL('./assets/images/services-grid.png', import.meta.url).href },
           ].map((post, i) => `
             <article class="blog-card" data-animate="fade-up" data-delay="${i * 150}">
               <div class="blog-card__image-wrap">
